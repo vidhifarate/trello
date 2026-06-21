@@ -1,0 +1,51 @@
+{
+  "name": "Trello Clone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc --noEmit && swc src -d dist",
+    "start": "node dist/src/index.js",
+    "dev": "nodemon --watch src --ext ts --exec \"pnpm build && pnpm start\" "
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1066.0",
+    "@aws-sdk/client-ses": "^3.1066.0",
+    "@aws-sdk/client-sesv2": "^3.1066.0",
+    "@aws-sdk/s3-request-presigner": "^3.1070.0",
+    "@types/aws-sdk": "^2.7.4",
+    "add": "^2.0.6",
+    "aws-sdk": "^2.1693.0",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.2.0",
+    "pg": "^8.21.0",
+    "pg-hstore": "^2.3.4",
+    "redis": "^6.0.0",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@swc/cli": "^0.8.1",
+    "@swc/core": "^1.15.41",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.1.0",
+    "@types/node": "^25.9.2",
+    "nodemon": "^3.1.14"
+  }
+}
